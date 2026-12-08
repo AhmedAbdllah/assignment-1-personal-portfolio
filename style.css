@@ -1,0 +1,116 @@
+.nav button {
+  border-radius: 10px;
+  background-color: #2a5685;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  border-color: rgba(211, 211, 211, 0.26);
+  padding: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.nav a {
+  margin: 0px 5px;
+}
+.bg-gray {
+  background-color: #f2f5f9;
+}
+.first {
+  text-align: center;
+  background: #18487b;
+  color: white;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    Arial,
+    sans-serif;
+  padding: 5px;
+  width: 35%;
+  box-sizing: border-box;
+  margin: auto;
+  border-radius: 15px;
+}
+.card {
+  text-align: left;
+  background: #ffffff;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    Arial,
+    sans-serif;
+  padding: 2px 25px;
+  width: 35%;
+  box-sizing: border-box;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+.card h2 {
+  color: #2a5685;
+  border-bottom: 1px #cfdce7 solid;
+  padding: 0px 0px 10px 0px;
+}
+.font-size {
+  font-size: 13px;
+}
+.font-color{ 
+    color: #2a5685;
+}
+.light-blue {
+  color: lightblue;
+}
+.img {
+  border-radius: 50%;
+  width: 100px;
+  float: left;
+  margin: 0 15px 20px 0px;
+}
+.clear {
+  clear: both;
+}
+.mark {
+  color: #2a5685;
+  font-weight: bold;
+}
+.mark-2 {
+  color: #a5c7e4;
+  font-weight: bold;
+}
+.smoll-card {
+  width: 23%;
+  height: 130px;
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 20px 1%;
+  border-radius: 10px;
+  border: 1px #cfdce7 solid;
+  float: left;
+  background-color: #f9fcff;
+}
+.jop{
+  border: 1px #cfdce7 solid;
+  border-left:4px #18487b solid;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.font-weight{
+  font-weight: bold;
+}
+.contact {
+  background-color: #18487b;
+  color: white;
+}
+
+.contact h2 {
+  color: white;
+}
+.bg-darkblue{
+  background:#102336;
+  height: 80px;
+  text-align: center;
+  padding-top: 30px;
+}
+.padding-bottom{
+  padding-bottom: 15px;
+}
