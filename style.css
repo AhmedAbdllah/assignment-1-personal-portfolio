@@ -53,8 +53,8 @@
 .font-size {
   font-size: 13px;
 }
-.font-color{ 
-    color: #2a5685;
+.font-color {
+  color: #2a5685;
 }
 .light-blue {
   color: lightblue;
@@ -87,14 +87,14 @@
   float: left;
   background-color: #f9fcff;
 }
-.jop{
+.jop {
   border: 1px #cfdce7 solid;
-  border-left:4px #18487b solid;
+  border-left: 4px #18487b solid;
   padding: 10px;
   border-radius: 10px;
   margin-bottom: 15px;
 }
-.font-weight{
+.font-weight {
   font-weight: bold;
 }
 .contact {
@@ -105,15 +105,16 @@
 .contact h2 {
   color: white;
 }
-.bg-darkblue{
-  background:#102336;
+.bg-darkblue {
+  background: #102336;
   height: 80px;
   text-align: center;
   padding-top: 30px;
 }
-.padding-bottom{
+.padding-bottom {
   padding-bottom: 15px;
-}@media (max-width: 768px) {
+}
+@media (max-width: 768px) {
   .first,
   .about-me,
   .card {
