@@ -1,102 +1,146 @@
-.nav button {
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- Buttons (links styled as buttons) ---------- */
+.btn {
+  display: inline-block;
+  text-decoration: none;
   border-radius: 10px;
   background-color: #2a5685;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(211, 211, 211, 0.26);
   color: white;
-  border-color: rgba(211, 211, 211, 0.26);
-  padding: 5px;
+  padding: 5px 10px;
   font-size: 12px;
   cursor: pointer;
+  margin: 5px 5px 0 0;
 }
-.nav a {
-  margin: 0px 5px;
+
+.nav .btn {
+  margin: 0 5px;
 }
+
+/* ---------- General ---------- */
 .bg-gray {
   background-color: #f2f5f9;
 }
+
 .first {
   text-align: center;
   background: #18487b;
   color: white;
-  font-family:
-    "Segoe UI",
-    system-ui,
-    -apple-system,
-    Arial,
-    sans-serif;
-  padding: 5px;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  padding: 5px 5px 15px;
   width: 35%;
-  box-sizing: border-box;
   margin: auto;
   border-radius: 15px;
 }
+
 .card {
   text-align: left;
   background: #ffffff;
-  font-family:
-    "Segoe UI",
-    system-ui,
-    -apple-system,
-    Arial,
-    sans-serif;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
   padding: 2px 25px;
   width: 35%;
-  box-sizing: border-box;
   margin: 15px auto;
   border-radius: 10px;
 }
+
 .card h2 {
   color: #2a5685;
   border-bottom: 1px #cfdce7 solid;
   padding: 0px 0px 10px 0px;
 }
+
 .font-size {
   font-size: 13px;
 }
+
 .font-color {
   color: #2a5685;
 }
+
 .light-blue {
   color: lightblue;
 }
-.img {
-  border-radius: 50%;
-  width: 100px;
-  float: left;
-  margin: 0 15px 20px 0px;
-}
-.clear {
-  clear: both;
-}
+
 .mark {
   color: #2a5685;
   font-weight: bold;
 }
+
 .mark-2 {
   color: #a5c7e4;
   font-weight: bold;
 }
-.smoll-card {
-  width: 23%;
-  height: 130px;
-  box-sizing: border-box;
-  padding: 10px;
-  margin: 20px 1%;
-  border-radius: 10px;
-  border: 1px #cfdce7 solid;
-  float: left;
-  background-color: #f9fcff;
+
+.font-weight {
+  font-weight: bold;
 }
-.jop {
+
+/* ---------- Clear floats ---------- */
+.clear {
+  clear: both;
+}
+
+/* ---------- Profile image ---------- */
+.img {
+  border-radius: 50%;
+  width: 100px;
+  display: block;
+}
+
+/* ---------- About (flex to center vertically) ---------- */
+.about-card {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+}
+
+.about-img {
+  width: 120px;
+  flex-shrink: 0;
+}
+
+.about-text {
+  flex: 1;
+}
+
+/* ---------- Skills ---------- */
+.skill-card {
+  width: 25%;
+  float: left;
+  padding: 10px;
+}
+
+.inner {
+  border: 1px #cfdce7 solid;
+  background-color: #f9fcff;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 130px;
+}
+
+/* ---------- Experience ---------- */
+.job {
   border: 1px #cfdce7 solid;
   border-left: 4px #18487b solid;
   padding: 10px;
   border-radius: 10px;
   margin-bottom: 15px;
 }
-.font-weight {
-  font-weight: bold;
+
+.job-img {
+  float: left;
+  width: 115px;
 }
+
+.job-text {
+  float: left;
+  width: calc(100% - 115px);
+}
+
+/* ---------- Contact & footer ---------- */
 .contact {
   background-color: #18487b;
   color: white;
@@ -105,24 +149,25 @@
 .contact h2 {
   color: white;
 }
-.bg-darkblue {
-  background: #102336;
-  height: 80px;
-  text-align: center;
-  padding-top: 30px;
-}
+
 .padding-bottom {
   padding-bottom: 15px;
 }
+
+.bg-darkblue {
+  background: #102336;
+  text-align: center;
+  padding: 25px;
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
   .first,
-  .about-me,
   .card {
     width: 90%;
   }
 
-  .smoll-card {
-    width: 48%;
-    height: auto;
+  .skill-card {
+    width: 50%;
   }
 }
